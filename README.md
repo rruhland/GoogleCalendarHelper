@@ -76,6 +76,18 @@ Available tools:
 
 The MCP server uses the same parsing, title shortening, vague-time inference, and safety checks as the CLI. It expects the Google OAuth environment variables to already be set up if you want to create events.
 
+### Remote deployment note
+
+If you want other AI clients to use the same scheduling brain later, this MCP server is the place to start.
+
+What would change for a hosted version:
+- swap the current stdio transport for a public HTTP or SSE transport
+- move secrets out of local `.env` files and into hosted secret storage
+- add an auth layer so only your agents can create or update events
+- keep the same shared planner and validation code so behavior stays consistent
+
+That path is not required for the local Codex setup, but it is the right foundation if you later want Claude, ChatGPT, or another agent to talk to the same calendar workflow.
+
 ## Codex plugin
 
 A home-local Codex plugin is registered at:

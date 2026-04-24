@@ -35,7 +35,7 @@ The current setup is great for Codex and local workflows, but ChatGPT online nee
 
 ### Custom GPT with Actions
 
-- Useful if you want a dedicated “calendar assistant” chat experience.
+- Useful if you want a dedicated "calendar assistant" chat experience.
 - Also requires a public API and auth.
 - Good when you want a curated entry point instead of attaching tools to each chat manually.
 
@@ -45,4 +45,3 @@ The current setup is great for Codex and local workflows, but ChatGPT online nee
 - Add deployment config for the hosted service.
 - Switch auth handling from local `.env` storage to hosted secrets or OAuth.
 - Keep the current local CLI and Codex plugin as the fast local workflow.
-
